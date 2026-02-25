@@ -1,0 +1,1 @@
+run SQL - mysql -u root -p demo < test.sql
