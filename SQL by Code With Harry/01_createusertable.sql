@@ -2,7 +2,7 @@
 CREATE DATABASE IF NOT EXISTS sqlbycodewithharry;
 USE sqlbycodewithharry;
 
-CREATE TABLE users (
+CREATE TABLE if NOT EXISTS users (
     id INT AUTO_INCREMENT PRIMARY KEY,
     name VARCHAR(100) NOT NULL,
     email VARCHAR(100) UNIQUE NOT NULL,
@@ -13,3 +13,19 @@ CREATE TABLE users (
 );
 
 
+SELECT COUNT(*) FROM users;
+
+
+CREATE VIEW high_salary_users AS
+SELECT id, name, salary
+FROM users
+WHERE salary > 70000;
+SELECT * FROM high_salary_users;
+
+
+SHOW INDEXES FROM users;
+
+SELECT * FROM users
+
+
+DROP TABLE users;

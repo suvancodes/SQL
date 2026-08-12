@@ -1,4 +1,5 @@
-USE startersql;
+-- Active: 1771784571765@@127.0.0.1@3306@sqlbycodewithharry
+USE sqlbycodewithharry;
 DROP TABLE IF EXISTS addresses;
 
 CREATE TABLE addresses (
@@ -33,3 +34,9 @@ VALUES
 (18, '11 North Usman Road', 'Chennai', 'Tamil Nadu', '600017'),
 (19, '33 Residency Road', 'Bengaluru', 'Karnataka', '560025'),
 (20, '22 Hazratganj', 'Lucknow', 'Uttar Pradesh', '226001');
+
+
+SELECT* FROM addresses;
+
+
+ SELECT * FROM users;
